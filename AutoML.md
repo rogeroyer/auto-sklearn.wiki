@@ -3,7 +3,7 @@
 - [AUTOML](http://www.ml4aad.org/automl/)
 
 - [what is auto-sklearn](http://automl.github.io/auto-sklearn/stable/)
-- - Example
+  - Example
 ```python
 >>> import autosklearn.classification
 >>> cls = autosklearn.classification.AutoSklearnClassifier()
